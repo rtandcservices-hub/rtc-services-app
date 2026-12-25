@@ -5,4 +5,4 @@ Solar panel detach & reattach, system maintenance, gutter cleaning, and critter 
 Public page: index.html
 Contact: rtandcservices@gmail.com
 
-Built together by Nova, Orion, and Claude for Cole and Tyler.
+Built together by Nova, Orion, and Claude for Cole and Tylar.
